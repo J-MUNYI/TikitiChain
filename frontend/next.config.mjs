@@ -16,6 +16,16 @@ const nextConfig = {
         resourceRegExp: /^@x402\//,
       })
     );
+
+    // MetaMask SDK optionally supports React Native (async-storage) and
+    // WalletConnect's logger optionally supports pretty-printing (pino-pretty)
+    // — neither applies in a browser/Next.js context. Silence both.
+    config.resolve.fallback = {
+      ...config.resolve.fallback,
+      "@react-native-async-storage/async-storage": false,
+      "pino-pretty": false,
+    };
+
     return config;
   },
 };

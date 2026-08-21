@@ -111,7 +111,7 @@ fork: **Pay with crypto wallet** or **Pay with M-Pesa or card**.
 ## Next steps
 
 - [ ] Replace `lib/mockData.ts` (frontend) and `src/data/events.js` (backend) with one real API backed by Postgres — right now event/price data is duplicated between them
-- [ ] Swap `backend/src/services/paymentStore.js` (in-memory) for Redis or a Postgres table — it currently resets on server restart
+- [ ] Swap `backend/src/services/paymentStore.js` (in-memory) for Redis or a Postgres table — it currently resets on server restart.
 - [ ] Replace the MVP wallet-generation shortcut (`backend/src/services/wallet.js`) with a proper embedded-wallet provider (Privy, Dynamic, thirdweb) so the backend never generates or sees private keys
 - [ ] Index `EventCreated` / `TicketPurchased` / `PrepaidTicketMinted` logs (via a subgraph or a simple listener) instead of relying on mock "My Tickets" data
 - [ ] Wire event image + metadata upload to IPFS/NFT.storage in the Create Event flow
